@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/icon-modern-shield.svg" alt="Click Guardian Logo" width="128" height="128">
+  <img src="https://raw.githubusercontent.com/AHS12/click-guardian/refs/heads/main/assets/icon-modern-shield.svg" alt="Click Guardian Logo" width="128" height="128">
 </p>
 
 <h1 align="center">Click Guardian</h1>
