@@ -16,7 +16,7 @@ Welcome to Click Guardian! This guide will help you get started and explain what
 ### 1. Blocked Double Clicks Counter
 
 - The large circle shows how many double clicks have been blocked since you started protection.
-- **When protection is active, the circle is green. When protection is stopped, the circle turns red
+- **When protection is active, the circle is green. When protection is stopped, the circle turns red**
 
 ---
 
@@ -56,6 +56,41 @@ Welcome to Click Guardian! This guide will help you get started and explain what
 2. Click **Start Protection**.
 3. Watch the counter and log to see how many double clicks are blocked.
 4. To stop, click **Stop Protection**.
+
+---
+
+## ⚠️ Important Anti-Cheat Warning
+
+**MULTIPLAYER GAMING COMPATIBILITY NOTICE**
+
+This application uses low-level mouse hooks that may be detected by anti-cheat systems as potentially malicious software. **Use with caution when playing multiplayer games**.
+
+### Anti-Cheat Systems That May Flag This Application:
+
+- **BattlEye** (PUBG, Rainbow Six Siege, Fortnite, etc.)
+- **EasyAntiCheat** (Apex Legends, Fall Guys, Rocket League, etc.)
+- **Vanguard** (Valorant) - _Extremely strict detection_
+- **VAC** (Steam games like CS2, Dota 2, etc.)
+- **FairFight/PunkBuster** (Battlefield series, etc.)
+
+### Recommendations for Gamers:
+
+1. **Stop Protection Before Gaming**: Always disable Click Guardian before launching multiplayer games
+2. **Exit Completely**: Use "Quit Application" from the system tray rather than just minimizing
+3. **Test in Single Player**: If unsure, test with single-player games first
+4. **Create Gaming Profile**: Consider using Windows Task Scheduler to automatically stop the service during gaming hours
+
+### Why This Happens:
+
+Anti-cheat systems flag applications that:
+
+- Install system-wide mouse hooks
+- Block or modify mouse input events
+- Monitor global system activity
+
+While Click Guardian is legitimate accessibility software, its technical methods are similar to those used by cheating software.
+
+**I am not responsible for any account bans or penalties resulting from anti-cheat detection. Use at your own risk with online games.**
 
 ---
 
