@@ -1,0 +1,1 @@
+Made with ❤️ by @AHS12 • © 2025 • GPL-3.0 Licensed
