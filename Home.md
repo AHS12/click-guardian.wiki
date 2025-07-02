@@ -38,7 +38,7 @@ This wiki will help you get started, understand how it works, and customize it t
 
 - [🔧 User Guide](https://github.com/AHS12/click-guardian/wiki/How-to-use-Click-Gurdian)  
 - [⚙️ How It Works](https://github.com/AHS12/click-guardian?tab=readme-ov-file#how-it-works)  
-- [📄 License](https://github.com/AHS12/click-guardian/blob/main/LICENSE)  
+- [📄 License](https://github.com/AHS12/click-guardian/blob/main/LICENSE.txt)  
 - [⬇️ Download the App](https://github.com/AHS12/click-guardian/releases)  
 - [💻 Source Code](https://github.com/AHS12/click-guardian)  
 
