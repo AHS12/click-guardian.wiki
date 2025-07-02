@@ -1,49 +1,52 @@
+<table align="center" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; border: none; margin: 0 auto;">
+  <tr>
+    <td style="border: none; padding: 0;">
+      <img src="https://raw.githubusercontent.com/AHS12/click-guardian/main/assets/icon-modern-shield.svg" alt="Click Guardian Logo" width="64" height="64">
+    </td>
+    <td style="padding-left: 10px; vertical-align: middle; font-size: 28px; font-weight: bold; border: none; padding: 0;">
+      Click Guardian
+    </td>
+  </tr>
+</table>
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/AHS12/click-guardian/refs/heads/main/assets/icon-modern-shield.svg" alt="Click Guardian Logo" width="128" height="128">
+  <a href="https://github.com/AHS12/click-guardian/actions/workflows/windows_build.yml">
+    <img src="https://github.com/AHS12/click-guardian/actions/workflows/windows_build.yml/badge.svg" alt="Build Status">
+  </a>
+  <a href="https://github.com/AHS12/click-guardian/releases">
+    <img src="https://img.shields.io/github/downloads/AHS12/click-guardian/total" alt="Downloads">
+  </a>
+  <a href="https://github.com/AHS12/click-guardian/stargazers">
+    <img src="https://img.shields.io/github/stars/AHS12/click-guardian" alt="Stars">
+  </a>
+  <a href="https://github.com/AHS12/click-guardian/releases">
+    <img src="https://img.shields.io/github/v/release/AHS12/click-guardian" alt="Latest Release">
+  </a>
 </p>
 
-<h1 align="center">Click Guardian</h1>
+---
 
-<p align="center">
-  <strong>An application that prevents accidental double-clicks by introducing a customizable delay between mouse clicks - currently available on Windows.</strong>
-</p>
+# Welcome to the Click Guardian Wiki
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/AHS12/click-guardian/refs/heads/main/image1.png" alt="Click Guardian Screenshot" width="320">
-</p>
+Click Guardian is a lightweight desktop app designed to prevent unwanted mouse double-clicks — especially helpful for aging or faulty gaming mice.
 
-## Features
+This wiki will help you get started, understand how it works, and customize it to fit your needs.
 
-- 🎯 **Strict Double-Click Blocking**: Ensures no double-clicks are allowed under any circumstances
-- ⚙️ **Customizable Delay**: Set delay from 5ms to 500ms (default: 50ms)
-- � **Adaptive Protection**: Automatically increases delay when faulty mouse hardware is detected (never decreases below user setting)
-- �📊 **Real-time Logging**: Detailed logs for allowed and blocked clicks, including reasons and timestamps
-- 🖥️ **Modern GUI**: Clean and intuitive Fyne-based interface
-- 🚀 **Lightweight**: Minimal resource usage
-- 🛡️ **Safe**: Only monitors clicks, doesn't interfere with other mouse operations
+---
 
-## How It Works
+## 📌 Important Links
 
-The application installs a low-level mouse hook that monitors left and right mouse button clicks. When a click is detected:
+- [🔧 User Guide](https://github.com/AHS12/click-guardian/wiki/Getting-Started)  
+- [⚙️ How It Works](https://github.com/AHS12/click-guardian/wiki/How-to-use-Click-Gurdian)  
+- [📄 License](https://github.com/AHS12/click-guardian/blob/main/LICENSE)  
+- [⬇️ Download the App](https://github.com/AHS12/click-guardian/releases)  
+- [💻 Source Code](https://github.com/AHS12/click-guardian)  
 
-1. **First Click**: Always allowed and logged
-2. **Subsequent Clicks**: Strictly blocked if they occur within the specified delay period for that specific button
-3. **Independent Timers**: Left and right mouse buttons have separate timers - switching between buttons doesn't reset the protection
-4. **Adaptive Protection**: Automatically detects faulty mouse hardware patterns (like low-pressure clicks) and increases the protection delay accordingly - never reduces below your selected setting
+---
 
-The adaptive system ensures maximum protection against problematic mice while maintaining your chosen baseline delay for normal operation.
+## ⚠️ Note
 
-## Quick Start
+Click Guardian is **not intended for use in online gaming**, as it may interfere with anti-cheat systems. Use responsibly.
 
-1. **Set Delay**: Enter your desired delay in milliseconds (5-500ms)
-2. **Start Protection**: Click "Start Protection" to begin monitoring clicks
-3. **Monitor Activity**: Watch the real-time log showing allowed/blocked clicks
-4. **Stop Protection**: Click "Stop Protection" when finished
-
-### Auto-Start Features
-
-- **Start with Windows**: Enable "Start with Windows and auto-enable protection" to automatically launch when Windows boots
-- **Seamless Protection**: When enabled, the app starts minimized to system tray and automatically begins protection with your configured delay
-- **Perfect for Always-On Protection**: One checkbox for complete hands-off protection that starts automatically with Windows
 
 _Tip: Start with the default 50ms delay - it works well for most users._
