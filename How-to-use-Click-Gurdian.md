@@ -1,5 +1,3 @@
-# Click Guardian – User Guide
-
 Welcome to Click Guardian! This guide will help you get started and explain what each part of the app does.
 
 ---
