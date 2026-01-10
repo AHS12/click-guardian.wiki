@@ -1,4 +1,6 @@
-Welcome to Click Guardian! This guide will help you get started and explain what each part of the app does.
+# Welcome to Click Guardian!
+
+This guide will help you get started and explain what each part of the app does.
 
 ---
 
@@ -25,18 +27,45 @@ Welcome to Click Guardian! This guide will help you get started and explain what
 
 ---
 
-### 3. Configuration Section
+### 3. Settings Configuration
 
-- **Delay (ms) Slider:**  
+Click the **Settings** (gear icon) button to open the configuration window. The settings are organized into three tabs:
+
+#### ⚙️ General Tab
+
+- **Double-Click Threshold:**
   Adjust how much time (in milliseconds) must pass between clicks to avoid blocking.
-  - Lower values = faster double clicks allowed  
+  - Lower values = faster double clicks allowed
   - Higher values = stricter blocking
 
-- **Minimize to system tray when closing:**  
-  If checked, closing the window will minimize the app to the tray instead of exiting.
+- **Application Behavior:**
+  - **Minimize to system tray when closing:** If checked, closing the window will minimize the app to the tray instead of exiting.
+  - **Start with Windows:** If checked, Click Guardian will launch automatically when you start your computer.
 
-- **Start with Windows and auto-enable protection:**  
-  If checked, Click Guardian will launch automatically when you start your computer and begin protecting right away.
+#### 🖱️ Buttons Tab
+
+Select which mouse buttons you want to protect from accidental double-clicks. You can toggle protection individually for:
+
+- **Left Mouse Button**
+- **Right Mouse Button**
+- **Middle Mouse Button**
+- **Mouse Button 4 (XBUTTON1)**
+- **Mouse Button 5 (XBUTTON2)**
+
+#### 🛠️ Advanced Tab
+
+*These settings help fix faulty mouse hardware that drops items while dragging.*
+
+**Drag Fix (Anti-Bounce):**
+- **Enable Drag Fix (Experimental):** Turns on protection against accidental drops during drags.
+- **Drag Fix Threshold:** Adjusts the sensitivity for detecting a "bouncing" switch release.
+  - *Problem:* A faulty mouse switch might momentarily "release" while you are dragging a file.
+  - *Solution:* This feature ignores that momentary release if you re-click immediately.
+
+**High Privilege Pause:**
+- **High Privilege Pause Duration:** Sets how long protection is paused after interacting with an Admin window.
+  - *Problem:* Windows security can block the app on "Administrator" programs (e.g., Task Manager), causing stuck drags.
+  - *Solution:* Pauses protection when interacting with these windows.
 
 ---
 
